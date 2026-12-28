@@ -3,6 +3,7 @@
 
 M1
 Introduction and Fundamentals
+
 M1
 Data Representation 
 
